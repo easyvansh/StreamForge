@@ -1,0 +1,68 @@
+@layer base {
+  :root {
+    /* Default (Stripe-like) */
+    --bg-app: #f7f9fc;
+    --bg-card: #ffffff;
+    --bg-sidebar: #ffffff;
+    --border-subtle: #e2e8f0;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --accent-primary: #6366f1; /* Indigo */
+    --accent-success: #10b981;
+    --accent-danger: #ef4444;
+    --font-base: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --radius-card: 8px;
+    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  }
+
+  [data-theme='obsidian'] {
+    --bg-app: #0f1115;
+    --bg-card: #181b21;
+    --bg-sidebar: #0f1115;
+    --border-subtle: #2a2f3a;
+    --text-primary: #ffffff;
+    --text-secondary: #9ca3af;
+    --accent-primary: #e50914; /* Netflix Red */
+    --accent-success: #39e553; /* Neon Green */
+    --accent-danger: #e50914;
+    --radius-card: 4px;
+    --shadow-card: none;
+  }
+
+  [data-theme='datadog'] {
+    --bg-app: #f5f5f5;
+    --bg-card: #ffffff;
+    --bg-sidebar: #2d2d2d;
+    --border-subtle: #d1d5db;
+    --text-primary: #111827;
+    --text-secondary: #4b5563;
+    --accent-primary: #7c3aed; /* Violet */
+    --accent-success: #059669;
+    --accent-danger: #dc2626;
+    --font-base: 'Inter', sans-serif; /* Will force mono numbers in UI */
+    --radius-card: 0px;
+    --shadow-card: none;
+    font-size: 12px; /* Small base font */
+  }
+
+  [data-theme='linear'] {
+    --bg-app: #080808;
+    --bg-card: rgba(255, 255, 255, 0.03);
+    --bg-sidebar: #080808;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --text-primary: #eeeeee;
+    --text-secondary: #888888;
+    --accent-primary: #5e6ad2;
+    --accent-success: #4cc38a;
+    --accent-danger: #e35555;
+    --radius-card: 12px;
+    --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+  }
+}
+
+.font-mono-nums {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+}
